@@ -1,0 +1,475 @@
+
+.kfc_header{
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 2;
+}
+
+
+.header{
+    
+    height: 30px;
+    width: 100%;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    background-color: white;
+    
+
+    
+
+    
+}
+.header-para{
+    height: 30px;
+    width: 390px;
+   
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+.logo{
+    
+    height: 12px;
+    padding: 10px;
+    
+   
+}
+.header-button{
+    
+    height: 12px;
+    padding: 10px;
+    margin-left: 10px;
+    display: flex;
+    align-items: center;
+     
+
+}
+.kfc{
+   
+    height: 60px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    margin-bottom: 20px;
+    background-color: white;
+    
+
+}
+.kfc-logo{
+    height: 20px;
+    padding: 5px;
+}
+.kfc-one{
+    height: 50px;
+    width: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-right: 30px;
+    
+}
+.kfc-two{
+    height: 50px;
+    width: 100px;
+    display: flex;
+    position: relative;
+    position: absolute;
+    right: 200px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.login-logo{
+    height: 20px;
+
+}
+.kfc-img{
+    height: 40px;
+}
+.kfc-logo-one{
+    height: 50px;
+    width: 100px;
+    display: flex;
+    position: relative;
+    position: absolute;
+    right: 100px;
+    align-items: center;
+}
+.line{
+    color: burlywood;
+}
+.delivery{
+    border: 1px solid;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: black;
+    
+
+}
+.delivery-one{
+    display: flex;
+    height: 70px;
+    width: 60%;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+    border: 1px solid black;
+    
+}
+.images{
+    
+    height: 1300px;
+    width: 100%;
+    /* margin-left: 40px; */
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    /* border: 1px solid black; */
+    
+}
+.image-one{
+    height: 540px;
+    width:600px;
+    border: 1px solid black; 
+    background-color:#f8f7f5
+;
+}
+.image-zero{
+    height: 100px;
+    width: 80%;
+    margin-bottom: 30px;
+    
+
+    
+}
+.img-two{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5
+    
+}
+.img-three{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5
+}
+.img-four{
+     height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5
+}
+.img-five{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black; 
+    background-color:#f8f7f5 
+}
+.para-one{
+    height: 700px;
+    width: 100%;
+    position: relative;
+    position: absolute;
+    left: 190px;
+    margin-top: 50px;
+}
+.five-images{
+    height:560px;
+    width: 80%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 55px;
+    
+
+}
+.four-images{
+    height: 600px;
+    width: 50%;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.four-images-one{
+    height: 540px;
+    width: 290px;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.four-images-two{
+    height: 540px;
+    width: 290px;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.snacks-images{
+    height: 600px;
+    width: 100%;
+    /* border: 1px soild black; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.snack-img-one{
+    height: 300px;
+    width: 80%;
+    justify-content: space-evenly;
+    /* border: 1px solid black; */
+    display: flex;
+}
+.snack-img-two{
+    height: 300px;
+    width: 80%;
+    justify-content: space-evenly;
+    display: flex;
+    /* border: 1px solid black; */
+    
+}
+.img-six{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5 
+}
+.img-seven{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5 
+}
+.img-eight{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black; 
+    background-color:#f8f7f5
+}
+.img-nine{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5 
+}
+.img-ten{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black; 
+    background-color:#f8f7f5
+}
+.img-eleven{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5 
+}
+.img-twle{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black; 
+    background-color:#f8f7f5
+}
+.img-thirdteen{
+    height: 250px;
+    width: 285px;
+    border: 1px solid black;
+    background-color:#f8f7f5 
+}
+.add{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+
+}
+.add-img{
+    height: 500px;
+    width: 25%;
+    border: 1px solid wheat;
+    background-color: 1px solid whitesmoke;
+    display: flex;
+    flex-direction: column;
+   
+    
+
+
+}
+.paragraph{
+   height: 700px; 
+    width: 100%;
+    margin-left: 40px;
+    /* border: 1px solid black; */
+}
+.add-shadow-sm{
+    height: 600px;
+    width: 90%;
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: space-around;
+}
+.add-img-2{
+    height: 500px;
+    width: 25%;
+    border: 1px solid wheat;
+    background-color: 1px solid whitesmoke;
+    display: flex;
+    flex-direction: column;
+
+}
+.add-img-3{
+    height: 500px;
+    width: 25%;
+    border: 1px solid wheat;
+    background-color: 1px solid whitesmoke;
+    display: flex;
+    flex-direction: column;
+
+}
+.footer{
+    height: 450px;
+    width: 100%;
+    background-color: black;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+}
+.footer-image{
+    height: 60px;
+    width: auto;
+    display: flex;
+    margin-left: 60px;
+    margin-top: 30px;
+   
+}
+
+
+.footer-b{
+    height: 280px;
+    width: 90%;
+    /* border: 1px solid wheat; */
+    display: flex;
+    margin-left: 60px;
+    margin-top: 60px; 
+   
+    
+}
+.footer-team-1{
+    height: 270px;
+    width: 20%;
+    /* border: 1px solid wheat; */
+    margin-bottom: 80px;
+}
+.footer-team-2{
+    height: 270px;
+    width: 20%;
+    /* border: 1px solid wheat; */
+     margin-bottom: 80px;
+}
+.footer-team-3{
+    height: 270px;
+    width: 20%;
+    /* border: 1px solid wheat; */
+}
+.footer-team-4{
+    height: 270px;
+    width: 20%;
+    /* border: 1px solid wheat; */
+}
+.button-1{
+    height: 100px;
+    width: 100%;
+    /* border: 1px solid black; */
+    margin-bottom: 60px;
+     display: flex;
+    justify-content: center;
+}
+.button-2{
+    height: 100px;
+    width: 100%;
+    /* border: 1px solid black; */
+    margin-bottom: 60px;
+     display: flex;
+    justify-content: center;
+}
+.button-3{
+    height: 100px;
+    width: 100%;
+    /* border: 1px solid black; */
+    
+    margin-bottom: 60px;
+    display: flex;
+    justify-content: center;
+}
+.footer-find{
+height: 80px;
+width: 40%;
+/* border: 1px solid wheat; */
+display: flex;
+flex-direction: row;
+align-items: center;
+ 
+}
+.footer-logo{
+    height: 20px;
+    width: 8%;
+    /* border: 1px solid wheat; */
+    display: flex;
+  
+}
+.footer-word{
+    height: 20px;
+    width: 50%;
+    /* border: 1px solid wheat; */
+    display: flex;
+    align-items: center;
+    
+}
+.footer-lastimages{
+    height: 350px;
+    width: 18%;
+    /* border: 1px solid wheat; */
+    display: flex;
+    flex-direction: column;
+}
+.google{
+    height: 70px;
+    width: 100%;
+    /* border: 1px solid wheat ; */
+    display: flex;
+    align-items: center;
+}
+.apple{
+    height: 50px;
+    width: 100%;
+    /* border: 1px solid wheat ; */
+    display: flex;
+    align-items: center;
+
+}
+.insta{
+    height: 50px;
+    width: 80%;
+    /* border: 1px solid wheat ; */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 100px;
+    
+
+}

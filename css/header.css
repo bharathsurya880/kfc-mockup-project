@@ -1,0 +1,16 @@
+.header{
+    border: 1px solid;
+    height: 50px;
+    width: 100%;
+    display: flex;
+
+}
+.main{
+    height: 500px;
+    width: 150%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.bucks{
+
+}
